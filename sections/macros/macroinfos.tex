@@ -1,0 +1,14 @@
+\newcommand{\info}[8]{
+  \begin{center}
+    \makebox[\textwidth][c]{
+      \begin{tabular}{c}
+        % Apenas o #1 fica dentro das chaves com \fontspec
+        {\fontspec{Droid Serif}\LARGE \textbf{#1}} \\
+        
+        % O restante do texto usará a fonte padrão do seu documento
+        #2 \textbf{|} \textbf{Celular:} #3 \\
+        \textbf{E-mail:} #4 \textbf{|} \href{#5}{\textbf{LinkedIn:} #6} \textbf{|} \href{#7}{\textbf{Github:} #8}
+      \end{tabular}
+    }
+  \end{center}
+}

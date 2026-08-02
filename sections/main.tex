@@ -1,0 +1,79 @@
+\documentclass[10pt,a4paper]{article}
+
+% PACOTES
+\usepackage[brazilian]{babel}
+
+\usepackage[a4paper,
+top=1.5cm,
+bottom=1.5cm,
+left=1.5cm,
+right=1.5cm]{geometry}
+
+\usepackage{titlesec}
+\usepackage{changepage}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{parskip}
+\usepackage{array}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\setmainfont{Arial}
+\definecolor{Blue}{RGB}{53,82,100}
+
+% MACROS DEFINIDAS
+\input{macros/macroinfos.tex}
+\input{macros/macroeducation.tex}
+\input{macros/macroprojeto.tex}
+\input{macros/macropalestra.tex}
+\input{macros/macrocolocacao.tex}
+\input{macros/macroexperiencia.tex}
+
+\pagenumbering{gobble}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries}
+  {\thesection}
+  {1em}
+  {}
+
+\titlespacing*{\section}
+  {0pt}         % Espaço à esquerda
+  {2.5ex}       % Espaço acima do título
+  {1pt}         % Espaço abaixo do título (quase colado)
+
+\begin{document}
+
+\input{conteudo/1. capa.tex}
+
+\rule{17,6cm}{1pt}
+
+% COMENTAR CASO NECESSÁRIO
+\section*{RESUMO PROFISSIONAL}
+\input{conteudo/2. resumo.tex}
+
+\section*{HABILIDADES TÉCNICAS E IDIOMAS}
+
+\input{conteudo/3. habilidades.tex}
+
+\rule{17,6cm}{1pt}
+
+\section*{FORMAÇÃO ACADÊMICA}
+\vspace{1pt}
+
+\input{conteudo/4. educacao.tex}
+
+\rule{17,6cm}{1pt}
+
+\section*{PROJETOS E PALESTRAS}
+
+\input{conteudo/5. projetos.tex}
+
+% \input{conteudo/6. competicoes.tex}
+
+\rule{17,6cm}{1pt}
+
+\section*{EXPERIÊNCIA EM LIDERANÇA E EXTRACURRICULARES}
+
+\input{conteudo/7. experiencia.tex}
+
+\end{document}

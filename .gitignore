@@ -1,0 +1,46 @@
+# Arquivos gerados pela compilação LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# PDF gerado — não versionar o output
+*.pdf
+
+# Editores e IDEs
+
+# VS Code (exceto as configurações do projeto)
+.vscode/*
+!.vscode/settings.json
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+output/

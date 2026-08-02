@@ -1,0 +1,11 @@
+\newcommand{\education}[4]{
+  \vspace{2pt}
+  \noindent
+  \colorbox{gray!15}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep}{%
+      % Primeira linha (dentro do bloco cinza)
+      \textcolor{Blue}{\textbf{#1}} \textbf{|} #2 \hfill \textbf{(#3 -- #4)}
+    }%
+  }\\[3pt] % Quebra a linha e deixa um pequeno espaço para a linha de baixo
+  % Segunda linha (fora do bloco cinza)
+}
